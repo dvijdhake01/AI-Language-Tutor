@@ -10,6 +10,8 @@
 ![Express](https://img.shields.io/badge/Express-4-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-Speech_APIs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-Optional-412991?style=for-the-badge&logo=openai&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-language-tutor-sepia.vercel.app/)
+> **Demo Mode:** Lessons, quizzes and template-based stories are available. Cloud speech services and generative AI require additional API configuration. The free backend may take longer to respond after inactivity.
 
 [Features](#features) · [Architecture](#architecture) · [Getting Started](#getting-started) · [API Reference](#api-reference) · [Roadmap](#roadmap)
 
