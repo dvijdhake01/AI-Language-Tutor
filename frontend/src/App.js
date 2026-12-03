@@ -13,7 +13,7 @@ export default function App() {
   const [dataset, setDataset] = useState(CLIENT_DATASET);
 
   useEffect(() => {
-    fetch('http://localhost:4000/api/dataset').then(r => r.json()).then(d => {
+    fetch('https://ai-language-tutor-backend-xnx2.onrender.com/api/dataset').then(r => r.json()).then(d => {
       // Merge or replace dataset if backend provided a richer one
       if (d && Object.keys(d).length > 0) setDataset(prev => ({ ...prev, ...d }));
     }).catch(() => {
