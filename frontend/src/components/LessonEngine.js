@@ -55,7 +55,7 @@ export default function LessonEngine({ targetLanguage = 'en', difficulty: initia
     const base64 = arrayBufferToBase64(arrayBuffer);
     let serverTranscript = '';
     try {
-      const r = await fetch('http://localhost:4000/api/stt', {
+      const r = await fetch('https://ai-language-tutor-backend-xnx2.onrender.com/api/stt', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ audioBase64: base64.split(',')[1] || base64, encoding: 'WEBM_OPUS', sampleRateHertz: 48000, languageCode: data.code || 'en-US' })
