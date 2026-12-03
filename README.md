@@ -177,7 +177,7 @@ Questions are selected from a bundled dataset rather than generated dynamically 
 ## Project Structure
 
 ```text
-Language-learner/
+AI-Language-Tutor/
 │
 ├── backend/
 │   ├── index.js
@@ -238,8 +238,8 @@ Before running the project, ensure you have:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/dvijdhake01/Language-learner.git
-cd Language-learner
+git clone https://github.com/dvijdhake01/AI-Language-Tutor.git
+cd AI-Language-Tutor
 ```
 
 ### Step 2: Install Backend Dependencies
@@ -635,7 +635,7 @@ Please include relevant testing details and never commit API credentials or priv
 
 Report issues here:
 
-[GitHub Issues](https://github.com/dvijdhake01/Language-learner/issues)
+[GitHub Issues](https://github.com/dvijdhake01/AI-Language-Tutor/issues)
 
 ---
 
@@ -673,9 +673,9 @@ Full Stack Development | Cloud Computing | Artificial Intelligence
 
 If you find this project interesting or helpful, consider giving it a star!
 
-![GitHub Stars](https://img.shields.io/github/stars/dvijdhake01/Language-learner?style=for-the-badge)
-![GitHub Forks](https://img.shields.io/github/forks/dvijdhake01/Language-learner?style=for-the-badge)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/dvijdhake01/Language-learner?style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/dvijdhake01/AI-Language-Tutor?style=for-the-badge)
+![GitHub Forks](https://img.shields.io/github/forks/dvijdhake01/AI-Language-Tutor?style=for-the-badge)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/dvijdhake01/AI-Language-Tutor?style=for-the-badge)
 
 **Built for learning, experimentation and hands-on experience with AI and cloud technologies.**
 
