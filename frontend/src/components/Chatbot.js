@@ -10,7 +10,7 @@ export default function Chatbot({ targetLanguage = 'en', difficulty = 'easy', da
 
   async function generateStory() {
     if (!prompt) return alert('Enter a prompt for the story');
-    const r = await fetch('http://localhost:4000/api/generate-story', {
+    const r = await fetch('https://ai-language-tutor-backend-xnx2.onrender.com/api/generate-story', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ prompt, targetLanguage: languageMeta.name, difficulty })
@@ -21,7 +21,7 @@ export default function Chatbot({ targetLanguage = 'en', difficulty = 'easy', da
 
   async function speakText(text) {
     if (!text) return alert('No text to speak');
-    const r = await fetch('http://localhost:4000/api/tts', {
+    const r = await fetch('https://ai-language-tutor-backend-xnx2.onrender.com/api/tts', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text, voice: ttsVoice })
